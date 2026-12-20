@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+dist/
+build/
+
+# Lokal konfiguration/output: kan indeholde egne IP'er, domæner og firewall-regler
+policy.yaml
+*.baseline.json
+baseline*.json
+*.log
+*.json.bak
+.env

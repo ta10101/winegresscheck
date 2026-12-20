@@ -1,0 +1,19 @@
+# WinEgressCheck eksempel-policy. Kopiér til policy.yaml og tilpas.
+# Kun mål her må testes. Alt andet afvises af guarden.
+
+allowed_networks:
+  - 127.0.0.1/32        # localhost
+  - ::1/128             # localhost IPv6
+  - 192.168.1.0/24      # eget LAN (tilpas)
+  - 192.0.2.10/32       # TEST-NET-1 (RFC 5737) dokumentationseksempel
+
+allowed_domains:
+  - localhost
+  - example.com         # RFC 2606 reserveret eksempeldomæne
+
+allowed_ports:
+  - 53
+  - 80
+  - 443
+
+timeout_seconds: 2.0
