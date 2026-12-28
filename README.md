@@ -36,3 +36,7 @@ py -m pytest -q
 ```
 
 All tests run offline; network and PowerShell calls are mocked.
+
+## License
+
+[MIT](LICENSE)
