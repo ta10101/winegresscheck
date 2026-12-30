@@ -17,3 +17,6 @@ baseline*.json
 *.log
 *.json.bak
 .env
+
+# Private noter til Claude
+CLAUDE.md
